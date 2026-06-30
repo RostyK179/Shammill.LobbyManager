@@ -10,6 +10,8 @@ namespace Shammill.LobbyManager.Services
 {
     public class LobbyService: ILobbyService
     {
+        //todo need to move it somewhere else. Like db
+        
         // Will move away from a singleton eventually, HA'd or DB etc.
         Dictionary<Guid, Lobby> lobbies = LobbyCache.Instance.Lobbies;
 

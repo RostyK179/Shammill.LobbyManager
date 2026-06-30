@@ -1,16 +1,10 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.IO;
-using System.Linq;
-using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.AspNetCore.SignalR;
-using Shammill.LobbyManager.Hubs;
 using Shammill.LobbyManager.Hubs.Notifiers;
 using Shammill.LobbyManager.Models;
 using Shammill.LobbyManager.Models.Requests;
 using Shammill.LobbyManager.Services.Interfaces;
-using Shammill.LobbyManager.Configuration;
 using System.Net;
 
 namespace Shammill.LobbyManager.Controllers
